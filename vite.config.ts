@@ -6,7 +6,7 @@ export default defineConfig({
   plugins: [react()],
   resolve: {
     alias: {
-      '@organization_template/react-client': fileURLToPath(new URL('../react-client/src/index.ts', import.meta.url)),
+      '@organization_template/react-client': fileURLToPath(new URL('../template-react-api-client/src/index.ts', import.meta.url)),
     },
   },
   server: {

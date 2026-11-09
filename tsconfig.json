@@ -8,12 +8,13 @@
     "moduleResolution": "Bundler",
     "noEmit": true,
     "paths": {
-      "@organization_template/react-client": ["../react-client/src/index.ts"]
+      "@organization_template/react-client": ["../template-react-api-client/src/index.ts"]
     },
     "rootDir": "..",
+    "skipLibCheck": true,
     "strict": true,
     "target": "ES2022"
   },
-  "include": ["src", "../react-client/src"],
+  "include": ["src", "../template-react-api-client/src"],
   "exclude": ["src/**/*.test.ts", "src/**/*.test.tsx"]
 }

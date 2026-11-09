@@ -44,7 +44,7 @@ jobs:
             sed -i '1i packages:\n  - .' pnpm-workspace.yaml
           fi
           pnpm install
-          pnpm run build --if-present
+          pnpm run build
 
       - name: Package application
         working-directory: template-react-backend
