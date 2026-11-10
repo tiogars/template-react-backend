@@ -1,8 +1,11 @@
 import type { CreateTaskRequest } from '@organization_template/react-client';
 
-export const apiBaseUrl = import.meta.env.VITE_API_BASE_URL ?? 'http://localhost:8080';
-export const docsBaseUrl = import.meta.env.VITE_DOCS_BASE_URL ?? 'http://localhost:8000';
-export const githubBaseUrl = import.meta.env.VITE_GITHUB_BASE_URL ?? 'https://github.com/tiogars/template-java-solution';
+const runtimeConfig = globalThis.window?.__APP_CONFIG__ ?? {};
+
+export const apiBaseUrl = runtimeConfig.apiBaseUrl || (import.meta.env.VITE_API_BASE_URL ?? 'http://localhost:8080');
+export const docsBaseUrl = runtimeConfig.docsBaseUrl || (import.meta.env.VITE_DOCS_BASE_URL ?? 'http://localhost:8000');
+export const githubBaseUrl =
+  runtimeConfig.githubBaseUrl || (import.meta.env.VITE_GITHUB_BASE_URL ?? 'https://github.com/tiogars/template-react-backend');
 
 export const seedRequests: CreateTaskRequest[] = [
   {
