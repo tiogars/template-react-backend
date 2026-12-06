@@ -1,4 +1,4 @@
-FROM nginxinc/nginx-unprivileged:1.30-alpine
+FROM nginxinc/nginx-unprivileged:1.31-alpine
 # Runtime URLs exposed through /config.js; empty values fall back to the build-time VITE_* values.
 ENV API_BASE_URL="" \
     DOCS_BASE_URL="" \
