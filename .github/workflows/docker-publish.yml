@@ -27,7 +27,7 @@ jobs:
           repository: tiogars/template-react-api-client
           path: template-react-api-client
 
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@v6
         with:
           version: 9
 
